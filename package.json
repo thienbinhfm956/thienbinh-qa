@@ -8,6 +8,6 @@
   },
   "scripts": {
     "start": "node server.mjs",
-    "check": "node --check server.mjs && node --test"
+    "check": "node --check server.mjs && node --test tests/integration.test.mjs tests/release.test.mjs"
   }
 }
